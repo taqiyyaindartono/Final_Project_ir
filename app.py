@@ -4,8 +4,9 @@ from src.bm25_retriever import BM25Retriever
 
 try:
     from src.dense_retriever import search_dense
+    DENSE_READY = True
 except ImportError:
-    from src.dense_retriever_stub import search_dense
+    DENSE_READY = False
 
 CORPUS = "data/corpus_ready.csv"
 
@@ -47,6 +48,11 @@ k = st.slider("Top-k", 1, 20, 10)
 if st.button("Cari") and query.strip():
     if method == "BM25":
         show(bm25.search(query, k))
+    elif not DENSE_READY:
+        st.warning("Dense Retrieval belum tersedia (menunggu src/dense_retriever.py dari Anggota 3).")
+        if method == "Side-by-Side":
+            st.subheader("BM25")
+            show(bm25.search(query, k))
     elif method == "Dense Retrieval":
         show(search_dense(query, k))
     else:

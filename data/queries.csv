@@ -1,0 +1,21 @@
+query_id,query_text,category
+Q01,Junior Data Analyst SQL Excel Jakarta Hybrid,exact_keyword
+Q02,Senior Backend Engineer Go Redis,exact_keyword
+Q03,DevOps Engineer Terraform GCP CI/CD,exact_keyword
+Q04,BI Analyst Power BI Tableau ETL Banking,exact_keyword
+Q05,QA Engineer Automation Testing Bandung,exact_keyword
+Q06,Frontend Developer ReactJS UI Engineer Remote,semantic_synonym
+Q07,Pembuat aplikasi mobile Android iOS Flutter,semantic_synonym
+Q08,Ahli olah data membuat dashboard dan laporan bisnis,semantic_synonym
+Q09,Insinyur kecerdasan buatan deployment model machine learning,semantic_synonym
+Q10,Penjaga keandalan server cloud dan monitoring sistem,semantic_synonym
+Q11,Lowongan magang backend programmer Golang Node.js,multilingual_id_en
+Q12,Kerja remote developer web TypeScript dari rumah,multilingual_id_en
+Q13,Lowongan fresh graduate data analyst tanpa syarat gelar,multilingual_id_en
+Q14,Magang software engineer Python GitHub,multilingual_id_en
+Q15,Kontrak kerja frontend developer JavaScript CSS,multilingual_id_en
+Q16,Data Scientist Python scikit-learn Surabaya,multi_criteria
+Q17,Product Analyst BigQuery Experimentation Fintech,multi_criteria
+Q18,Remote Indonesia Cloud Engineer AWS Docker,multi_criteria
+Q19,Junior QA Tester Yogyakarta On-site,multi_criteria
+Q20,API Engineer Redis PostgreSQL E-commerce,multi_criteria

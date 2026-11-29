@@ -1,63 +1,58 @@
-import re
+import sys
 import time
+from collections import defaultdict
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
-from collections import defaultdict
 from rank_bm25 import BM25Okapi
 
-# Stopwords bahasa Inggris standar sesuai praproses korpus Anggota 1
-ENGLISH_STOPWORDS = {
-    'i', 'me', 'my', 'myself', 'we', 'our', 'ours', 'ourselves', 'you', "you're",
-    "you've", "you'll", "you'd", 'your', 'yours', 'yourself', 'yourselves', 'he',
-    'him', 'his', 'himself', 'she', "she's", 'her', 'hers', 'herself', 'it', "it's",
-    'its', 'itself', 'they', 'them', 'their', 'theirs', 'themselves', 'what', 'which',
-    'who', 'whom', 'this', 'that', "that'll", 'these', 'those', 'am', 'is', 'are',
-    'was', 'were', 'be', 'been', 'being', 'have', 'has', 'had', 'having', 'do',
-    'does', 'did', 'doing', 'a', 'an', 'the', 'and', 'but', 'if', 'or', 'because',
-    'as', 'until', 'while', 'of', 'at', 'by', 'for', 'with', 'about', 'against',
-    'between', 'into', 'through', 'during', 'before', 'after', 'above', 'below',
-    'to', 'from', 'up', 'down', 'in', 'out', 'on', 'off', 'over', 'under', 'again',
-    'further', 'then', 'once', 'here', 'there', 'when', 'where', 'why', 'how', 'all',
-    'any', 'both', 'each', 'few', 'more', 'most', 'other', 'some', 'such', 'no',
-    'nor', 'not', 'only', 'own', 'same', 'so', 'than', 'too', 'very', 's', 't',
-    'can', 'will', 'just', 'don', "don't", 'should', "should've", 'now', 'd', 'll',
-    'm', 'o', 're', 've', 'y', 'ain', 'aren', "aren't", 'couldn', "couldn't", 'didn',
-    "didn't", 'doesn', "doesn't", 'hadn', "hadn't", 'hasn', "hasn't", 'haven',
-    "haven't", 'isn', "isn't", 'ma', 'mightn', "mightn't", 'mustn', "mustn't",
-    'needn', "needn't", 'shan', "shan't", 'shouldn', "shouldn't", 'wasn', "wasn't",
-    'weren', "weren't", 'won', "won't", 'wouldn', "wouldn't"
-}
+# Memastikan root proyek terbaca saat file dijalankan langsung dari terminal
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from src.preprocessing import preprocess_text
 
 
 class BM25Retriever:
-    def __init__(self, corpus_path: str, k1: float = 1.5, b: float = 0.75):
-        self.df = pd.read_csv(corpus_path)
-        self.df['clean_text'] = self.df['clean_text'].fillna('')
-        self.doc_ids = self.df['job_id'].tolist()
-        self.tokenized_corpus = [doc.split() for doc in self.df['clean_text']]
-        
+    """Mesin pencari baseline leksikal menggunakan algoritma Okapi BM25."""
+
+    def __init__(
+        self,
+        corpus_path: str | Path = PROJECT_ROOT / "data" / "corpus_ready.csv",
+        k1: float = 1.5,
+        b: float = 0.75,
+    ):
+        self.corpus_path = Path(corpus_path)
+        self.df = pd.read_csv(self.corpus_path)
+        self.df["clean_text"] = self.df["clean_text"].fillna("").astype(str)
+
+        self.doc_ids = self.df["job_id"].tolist()
+        self.tokenized_corpus = [doc.split() for doc in self.df["clean_text"]]
+
         self.k1 = k1
         self.b = b
         self.inverted_index = self._build_inverted_index()
         self.bm25 = BM25Okapi(self.tokenized_corpus, k1=self.k1, b=self.b)
 
-    def _build_inverted_index(self):
-        inv_idx = defaultdict(dict)
+    def _build_inverted_index(self) -> dict[str, dict[str, int]]:
+        """Membangun struktur inverted index (term -> {job_id: frekuensi})."""
+        inv_idx: dict[str, dict[str, int]] = defaultdict(dict)
         for doc_id, tokens in zip(self.doc_ids, self.tokenized_corpus):
             for token in tokens:
                 inv_idx[token][doc_id] = inv_idx[token].get(doc_id, 0) + 1
-        return inv_idx
+        return dict(inv_idx)
 
-    @staticmethod
-    def preprocess_query(query: str):
-        text = query.lower()
-        text = re.sub(r'[^a-z0-9\s\+\#]', ' ', text)
-        tokens = text.split()
-        return [t for t in tokens if t not in ENGLISH_STOPWORDS and len(t) > 1]
-
-    def search(self, query: str, top_k: int = 10):
+    def search(self, query: str, top_k: int = 10) -> list[dict]:
+        """Mencari dan meranking top-k lowongan kerja berdasarkan skor BM25."""
         start_time = time.perf_counter()
-        query_tokens = self.preprocess_query(query)
+
+        # Menggunakan fungsi praproses yang seragam dengan korpus Anggota 1
+        query_tokens = preprocess_text(query)
+        if not query_tokens:
+            return []
+
         scores = self.bm25.get_scores(query_tokens)
         top_indices = np.argsort(scores)[::-1][:top_k]
         elapsed_ms = (time.perf_counter() - start_time) * 1000
@@ -67,17 +62,42 @@ class BM25Retriever:
             row = self.df.iloc[idx]
             results.append({
                 "rank": rank,
-                "job_id": row['job_id'],
-                "job_title": row.get('job_title', ''),
-                "city": row.get('city', ''),
-                "work_mode": row.get('work_mode', ''),
-                "salary_mid_idr": row.get('salary_mid_idr', 0),
-                "score": float(scores[idx]),
-                "latency_ms": float(elapsed_ms)
+                "job_id": row["job_id"],
+                "job_title": row.get("job_title", ""),
+                "city": row.get("city", ""),
+                "work_mode": row.get("work_mode", ""),
+                "salary_mid_idr": row.get("salary_mid_idr", 0),
+                "score": round(float(scores[idx]), 4),
+                "latency_ms": round(float(elapsed_ms), 4),
             })
         return results
 
 
-def search_bm25(query: str, top_k: int = 10, corpus_path: str = "data/corpus_ready.csv"):
-    retriever = BM25Retriever(corpus_path=corpus_path)
-    return retriever.search(query=query, top_k=top_k)
+# Cache instance agar inisialisasi korpus tidak diulang jika dipanggil lewat fungsi
+_DEFAULT_RETRIEVER: BM25Retriever | None = None
+
+
+def search_bm25(
+    query: str,
+    top_k: int = 10,
+    corpus_path: str | Path = PROJECT_ROOT / "data" / "corpus_ready.csv",
+) -> list[dict]:
+    """Fungsi pembantu praktis untuk dipanggil dari evaluator.py maupun app.py."""
+    global _DEFAULT_RETRIEVER
+    if _DEFAULT_RETRIEVER is None or Path(corpus_path) != _DEFAULT_RETRIEVER.corpus_path:
+        _DEFAULT_RETRIEVER = BM25Retriever(corpus_path=corpus_path)
+    return _DEFAULT_RETRIEVER.search(query=query, top_k=top_k)
+
+
+if __name__ == "__main__":
+    retriever = BM25Retriever()
+    print(f"Total dokumen terindeks : {len(retriever.doc_ids)}")
+    print(f"Total kosakata unik     : {len(retriever.inverted_index)} term\n")
+
+    sample_query = "Data Analyst SQL Python Jakarta"
+    print(f"Hasil pencarian untuk kueri: '{sample_query}'")
+    for item in retriever.search(sample_query, top_k=5):
+        print(
+            f"#{item['rank']} | {item['job_id']} | {item['job_title']} "
+            f"({item['city']} - {item['work_mode']}) | Skor: {item['score']}"
+        )

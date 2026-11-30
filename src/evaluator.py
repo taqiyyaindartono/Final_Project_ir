@@ -87,3 +87,24 @@ def file_size_mb(path):
 
 def process_memory_mb():
     return psutil.Process().memory_info().rss / 1e6
+
+
+
+if __name__ == "__main__":
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    from src.bm25_retriever import BM25Retriever
+    from src.dense_retriever import search_dense
+
+    queries, qrels = load_queries(), load_qrels()
+    bm25 = BM25Retriever("data/corpus_ready.csv")
+    search_dense("warmup", 1)
+
+    bm25_df = evaluate(bm25.search, queries, qrels)
+    dense_df = evaluate(search_dense, queries, qrels)
+
+    print(summarize(BM25=bm25_df, Dense=dense_df).round(4))
+    for m in ["nDCG@10", "MAP", "MRR", "P@10"]:
+        print(f"{m}: p-value Wilcoxon = {significance(bm25_df, dense_df, m):.4f}")
+    print(f"Ukuran indeks FAISS (MB): {file_size_mb('data/faiss_dense.index'):.2f}")

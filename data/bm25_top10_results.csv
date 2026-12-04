@@ -1,0 +1,201 @@
+query_id,query_text,rank,job_id,job_title,city,work_mode,salary_mid_idr,score,latency_ms
+Q01,Junior Data Analyst SQL Excel Jakarta Hybrid,1,IDJOB202602735,Data Analyst,Jakarta,Hybrid,11000000,9.0296,17.853
+Q01,Junior Data Analyst SQL Excel Jakarta Hybrid,2,IDJOB202600898,Operations Analyst,Jakarta,Hybrid,10500000,8.716,17.853
+Q01,Junior Data Analyst SQL Excel Jakarta Hybrid,3,IDJOB202601698,Data Analyst,Surabaya,Hybrid,6500000,8.692,17.853
+Q01,Junior Data Analyst SQL Excel Jakarta Hybrid,4,IDJOB202603012,Data Analyst,Jakarta,On-site,9000000,8.6574,17.853
+Q01,Junior Data Analyst SQL Excel Jakarta Hybrid,5,IDJOB202601788,Marketing Data Analyst,Jakarta,On-site,12000000,8.4187,17.853
+Q01,Junior Data Analyst SQL Excel Jakarta Hybrid,6,IDJOB202601892,Operations Analyst,Jakarta,On-site,12000000,8.4187,17.853
+Q01,Junior Data Analyst SQL Excel Jakarta Hybrid,7,IDJOB202600080,Business Data Analyst,Jakarta,On-site,10000000,8.4142,17.853
+Q01,Junior Data Analyst SQL Excel Jakarta Hybrid,8,IDJOB202600074,Operations Analyst,Jakarta,On-site,11000000,7.9944,17.853
+Q01,Junior Data Analyst SQL Excel Jakarta Hybrid,9,IDJOB202600283,Marketing Data Analyst,Surabaya,Hybrid,8500000,7.9919,17.853
+Q01,Junior Data Analyst SQL Excel Jakarta Hybrid,10,IDJOB202601557,Business Data Analyst,Makassar,Hybrid,5500000,7.9919,17.853
+Q02,Senior Backend Engineer Go Redis,1,IDJOB202602378,Senior Backend Engineer,Bali,Hybrid,20000000,12.6375,10.5018
+Q02,Senior Backend Engineer Go Redis,2,IDJOB202603220,Senior Software Engineer Backend,Bandung,Hybrid,22500000,12.3992,10.5018
+Q02,Senior Backend Engineer Go Redis,3,IDJOB202600442,Senior Backend Engineer,Bandung,Remote,23500000,12.17,10.5018
+Q02,Senior Backend Engineer Go Redis,4,IDJOB202602289,Senior Software Engineer Backend,Semarang,Hybrid,21000000,11.9493,10.5018
+Q02,Senior Backend Engineer Go Redis,5,IDJOB202601626,Senior Backend Engineer,Yogyakarta,On-site,19000000,11.9493,10.5018
+Q02,Senior Backend Engineer Go Redis,6,IDJOB202601246,Senior Software Engineer Backend,Jakarta,Hybrid,27500000,11.7367,10.5018
+Q02,Senior Backend Engineer Go Redis,7,IDJOB202601566,Senior Software Engineer Backend,Bandung,On-site,23000000,11.7367,10.5018
+Q02,Senior Backend Engineer Go Redis,8,IDJOB202601926,Software Engineer Backend,Yogyakarta,Hybrid,8500000,10.9689,10.5018
+Q02,Senior Backend Engineer Go Redis,9,IDJOB202603036,Backend Engineer,Semarang,Hybrid,11500000,10.9689,10.5018
+Q02,Senior Backend Engineer Go Redis,10,IDJOB202601899,Backend Engineer,Tangerang,On-site,11000000,10.7562,10.5018
+Q03,DevOps Engineer Terraform GCP CI/CD,1,IDJOB202603027,DevOps Engineer,Semarang,On-site,10500000,17.3712,9.0024
+Q03,DevOps Engineer Terraform GCP CI/CD,2,IDJOB202601763,Cloud Engineer,Jakarta,Hybrid,23500000,16.4347,9.0024
+Q03,DevOps Engineer Terraform GCP CI/CD,3,IDJOB202601283,DevOps Engineer,Jakarta,On-site,19000000,16.3543,9.0024
+Q03,DevOps Engineer Terraform GCP CI/CD,4,IDJOB202603522,Senior DevOps Engineer,Bali,On-site,24000000,16.3543,9.0024
+Q03,DevOps Engineer Terraform GCP CI/CD,5,IDJOB202601340,Infrastructure Engineer,Medan,On-site,14000000,16.0806,9.0024
+Q03,DevOps Engineer Terraform GCP CI/CD,6,IDJOB202600344,DevOps Engineer,Jakarta,Hybrid,21000000,16.0418,9.0024
+Q03,DevOps Engineer Terraform GCP CI/CD,7,IDJOB202600029,DevOps Engineer,Makassar,Remote,15500000,16.0418,9.0024
+Q03,DevOps Engineer Terraform GCP CI/CD,8,IDJOB202602183,Infrastructure Engineer,Jakarta,Remote,32000000,15.7416,9.0024
+Q03,DevOps Engineer Terraform GCP CI/CD,9,IDJOB202600284,DevOps Engineer,Remote - Indonesia,Remote,10500000,15.4517,9.0024
+Q03,DevOps Engineer Terraform GCP CI/CD,10,IDJOB202601037,Lead Cloud Engineer,Remote - Indonesia,Remote,40500000,15.4166,9.0024
+Q04,BI Analyst Power BI Tableau ETL Banking,1,IDJOB202602078,Reporting Analyst,Bekasi,Remote,11500000,16.476,10.3786
+Q04,BI Analyst Power BI Tableau ETL Banking,2,IDJOB202603341,Data Visualization Analyst,Semarang,Hybrid,7000000,15.3157,10.3786
+Q04,BI Analyst Power BI Tableau ETL Banking,3,IDJOB202600835,Senior Business Intelligence Analyst,Surabaya,Remote,16000000,15.0513,10.3786
+Q04,BI Analyst Power BI Tableau ETL Banking,4,IDJOB202601338,Senior BI Analyst,Remote - Indonesia,Remote,21500000,14.6773,10.3786
+Q04,BI Analyst Power BI Tableau ETL Banking,5,IDJOB202600142,BI Analyst,Jakarta,On-site,13000000,14.6773,10.3786
+Q04,BI Analyst Power BI Tableau ETL Banking,6,IDJOB202603289,BI Analyst,Jakarta,Hybrid,11500000,14.5956,10.3786
+Q04,BI Analyst Power BI Tableau ETL Banking,7,IDJOB202600313,BI Analyst,Jakarta,On-site,14500000,14.5401,10.3786
+Q04,BI Analyst Power BI Tableau ETL Banking,8,IDJOB202600970,BI Analyst,Surabaya,Hybrid,8500000,14.5401,10.3786
+Q04,BI Analyst Power BI Tableau ETL Banking,9,IDJOB202601816,BI Analyst,Bandung,On-site,8500000,14.5401,10.3786
+Q04,BI Analyst Power BI Tableau ETL Banking,10,IDJOB202603250,BI Analyst,Remote - Indonesia,Remote,15000000,14.4375,10.3786
+Q05,QA Engineer Automation Testing Bandung,1,IDJOB202603292,Automation QA Engineer,Bandung,On-site,9500000,11.0662,7.7629
+Q05,QA Engineer Automation Testing Bandung,2,IDJOB202602754,Automation QA Engineer,Bandung,Hybrid,5000000,10.9834,7.7629
+Q05,QA Engineer Automation Testing Bandung,3,IDJOB202603203,Automation QA Engineer,Bandung,Remote,10500000,10.8819,7.7629
+Q05,QA Engineer Automation Testing Bandung,4,IDJOB202601991,Automation QA Engineer,Bandung,Remote,6500000,10.8819,7.7629
+Q05,QA Engineer Automation Testing Bandung,5,IDJOB202601061,Automation QA Engineer,Bandung,On-site,4500000,10.5317,7.7629
+Q05,QA Engineer Automation Testing Bandung,6,IDJOB202602316,Senior Automation QA Engineer,Bandung,On-site,14000000,9.8961,7.7629
+Q05,QA Engineer Automation Testing Bandung,7,IDJOB202600893,Automation QA Engineer,Bandung,On-site,6500000,9.87,7.7629
+Q05,QA Engineer Automation Testing Bandung,8,IDJOB202601781,QA Engineer,Bandung,Hybrid,9500000,9.87,7.7629
+Q05,QA Engineer Automation Testing Bandung,9,IDJOB202603156,QA Engineer,Bandung,Remote,9500000,9.7661,7.7629
+Q05,QA Engineer Automation Testing Bandung,10,IDJOB202600421,QA Engineer,Bandung,Remote,9000000,9.7661,7.7629
+Q06,Frontend Developer ReactJS UI Engineer Remote,1,IDJOB202601386,Web Developer,Medan,Remote,10500000,10.2686,8.306
+Q06,Frontend Developer ReactJS UI Engineer Remote,2,IDJOB202600031,Lead Web Developer,Remote - Indonesia,Remote,31500000,10.1225,8.306
+Q06,Frontend Developer ReactJS UI Engineer Remote,3,IDJOB202601705,Lead Web Developer,Medan,Remote,23500000,10.0436,8.306
+Q06,Frontend Developer ReactJS UI Engineer Remote,4,IDJOB202600025,Web Developer,Tangerang,Remote,16500000,9.8283,8.306
+Q06,Frontend Developer ReactJS UI Engineer Remote,5,IDJOB202601996,Web Developer,Surabaya,Remote,12500000,9.8283,8.306
+Q06,Frontend Developer ReactJS UI Engineer Remote,6,IDJOB202601501,Senior Web Developer,Surabaya,Remote,21000000,9.8283,8.306
+Q06,Frontend Developer ReactJS UI Engineer Remote,7,IDJOB202603226,Web Developer,Jakarta,Remote,19000000,9.622,8.306
+Q06,Frontend Developer ReactJS UI Engineer Remote,8,IDJOB202601764,Web Developer,Surabaya,Remote,15000000,9.622,8.306
+Q06,Frontend Developer ReactJS UI Engineer Remote,9,IDJOB202603576,Web Developer,Remote - Indonesia,Remote,12500000,9.5778,8.306
+Q06,Frontend Developer ReactJS UI Engineer Remote,10,IDJOB202603269,Web Developer,Remote - Indonesia,Remote,15000000,9.4094,8.306
+Q07,Pembuat aplikasi mobile Android iOS Flutter,1,IDJOB202600581,iOS Engineer,Surabaya,On-site,15000000,10.3589,8.7647
+Q07,Pembuat aplikasi mobile Android iOS Flutter,2,IDJOB202602995,iOS Engineer,Semarang,On-site,10500000,10.158,8.7647
+Q07,Pembuat aplikasi mobile Android iOS Flutter,3,IDJOB202600181,iOS Engineer,Medan,On-site,8500000,10.158,8.7647
+Q07,Pembuat aplikasi mobile Android iOS Flutter,4,IDJOB202603413,iOS Engineer,Yogyakarta,On-site,13000000,10.158,8.7647
+Q07,Pembuat aplikasi mobile Android iOS Flutter,5,IDJOB202601405,Android Engineer,Yogyakarta,On-site,9000000,10.0683,8.7647
+Q07,Pembuat aplikasi mobile Android iOS Flutter,6,IDJOB202602641,Lead Android Engineer,Tangerang,Hybrid,29500000,10.0683,8.7647
+Q07,Pembuat aplikasi mobile Android iOS Flutter,7,IDJOB202603565,Android Engineer,Medan,Hybrid,11500000,10.0683,8.7647
+Q07,Pembuat aplikasi mobile Android iOS Flutter,8,IDJOB202602586,iOS Engineer,Surabaya,Hybrid,9000000,9.965,8.7647
+Q07,Pembuat aplikasi mobile Android iOS Flutter,9,IDJOB202602445,iOS Engineer,Jakarta,On-site,13500000,9.965,8.7647
+Q07,Pembuat aplikasi mobile Android iOS Flutter,10,IDJOB202603058,iOS Engineer,Makassar,On-site,10500000,9.965,8.7647
+Q08,Ahli olah data membuat dashboard dan laporan bisnis,1,IDJOB202601708,Business Data Analyst,Bali,Hybrid,10000000,1.1418,11.0508
+Q08,Ahli olah data membuat dashboard dan laporan bisnis,2,IDJOB202600363,Senior Data Analyst,Bandung,On-site,13500000,1.1309,11.0508
+Q08,Ahli olah data membuat dashboard dan laporan bisnis,3,IDJOB202600493,Senior Marketing Data Analyst,Tangerang,On-site,19000000,1.1309,11.0508
+Q08,Ahli olah data membuat dashboard dan laporan bisnis,4,IDJOB202603175,Data Analyst,Jakarta,Remote,11000000,1.1309,11.0508
+Q08,Ahli olah data membuat dashboard dan laporan bisnis,5,IDJOB202602578,Data Analyst,Jakarta,On-site,14000000,1.1309,11.0508
+Q08,Ahli olah data membuat dashboard dan laporan bisnis,6,IDJOB202600979,Lead Marketing Data Analyst,Bali,Hybrid,16500000,1.1309,11.0508
+Q08,Ahli olah data membuat dashboard dan laporan bisnis,7,IDJOB202603320,Senior Data Analyst,Jakarta,On-site,19500000,1.1202,11.0508
+Q08,Ahli olah data membuat dashboard dan laporan bisnis,8,IDJOB202602235,Marketing Data Analyst,Bekasi,Hybrid,9000000,1.1202,11.0508
+Q08,Ahli olah data membuat dashboard dan laporan bisnis,9,IDJOB202602085,Marketing Data Analyst,Tangerang,Hybrid,10500000,1.1202,11.0508
+Q08,Ahli olah data membuat dashboard dan laporan bisnis,10,IDJOB202603093,Data Analyst,Tangerang,Remote,12500000,1.1097,11.0508
+Q09,Insinyur kecerdasan buatan deployment model machine learning,1,IDJOB202602285,Machine Learning Engineer,Jakarta,On-site,22500000,11.4261,9.5117
+Q09,Insinyur kecerdasan buatan deployment model machine learning,2,IDJOB202601293,Machine Learning Engineer,Jakarta,On-site,25500000,11.4261,9.5117
+Q09,Insinyur kecerdasan buatan deployment model machine learning,3,IDJOB202603508,Machine Learning Engineer,Jakarta,Hybrid,30500000,11.4261,9.5117
+Q09,Insinyur kecerdasan buatan deployment model machine learning,4,IDJOB202601060,Machine Learning Engineer,Remote - Indonesia,Remote,23500000,11.0371,9.5117
+Q09,Insinyur kecerdasan buatan deployment model machine learning,5,IDJOB202603260,Machine Learning Engineer,Bandung,On-site,18500000,11.0371,9.5117
+Q09,Insinyur kecerdasan buatan deployment model machine learning,6,IDJOB202601931,Senior Machine Learning Engineer,Bekasi,Hybrid,34500000,11.0371,9.5117
+Q09,Insinyur kecerdasan buatan deployment model machine learning,7,IDJOB202600153,Machine Learning Engineer,Yogyakarta,Remote,12000000,11.0371,9.5117
+Q09,Insinyur kecerdasan buatan deployment model machine learning,8,IDJOB202601075,Machine Learning Engineer,Yogyakarta,Hybrid,16500000,10.8526,9.5117
+Q09,Insinyur kecerdasan buatan deployment model machine learning,9,IDJOB202601025,Machine Learning Engineer,Remote - Indonesia,Remote,29000000,10.8526,9.5117
+Q09,Insinyur kecerdasan buatan deployment model machine learning,10,IDJOB202603496,Machine Learning Engineer,Jakarta,On-site,27500000,10.8526,9.5117
+Q10,Penjaga keandalan server cloud dan monitoring sistem,1,IDJOB202600679,Lead Cloud Engineer,Bali,On-site,30000000,6.1972,9.4645
+Q10,Penjaga keandalan server cloud dan monitoring sistem,2,IDJOB202603083,Cloud Engineer,Jakarta,Remote,31500000,6.0761,9.4645
+Q10,Penjaga keandalan server cloud dan monitoring sistem,3,IDJOB202602705,Cloud Engineer,Jakarta,On-site,28500000,5.9599,9.4645
+Q10,Penjaga keandalan server cloud dan monitoring sistem,4,IDJOB202600012,Cloud Engineer,Tangerang,Hybrid,17000000,5.9599,9.4645
+Q10,Penjaga keandalan server cloud dan monitoring sistem,5,IDJOB202600976,Senior Cloud Engineer,Bandung,Remote,30500000,5.7406,9.4645
+Q10,Penjaga keandalan server cloud dan monitoring sistem,6,IDJOB202602790,Senior Cloud Engineer,Jakarta,Remote,36000000,5.7406,9.4645
+Q10,Penjaga keandalan server cloud dan monitoring sistem,7,IDJOB202602253,Cloud Engineer,Jakarta,On-site,21500000,5.7406,9.4645
+Q10,Penjaga keandalan server cloud dan monitoring sistem,8,IDJOB202602102,Senior Cloud Engineer,Bandung,Hybrid,29500000,5.7406,9.4645
+Q10,Penjaga keandalan server cloud dan monitoring sistem,9,IDJOB202600321,Cloud Engineer,Surabaya,Remote,16000000,5.7406,9.4645
+Q10,Penjaga keandalan server cloud dan monitoring sistem,10,IDJOB202600605,Cloud Engineer,Jakarta,Hybrid,24000000,5.7406,9.4645
+Q11,Lowongan magang backend programmer Golang Node.js,1,IDJOB202600006,Backend Engineer,Semarang,Hybrid,8000000,9.9554,10.1356
+Q11,Lowongan magang backend programmer Golang Node.js,2,IDJOB202601032,Backend Engineer,Yogyakarta,Hybrid,9000000,9.759,10.1356
+Q11,Lowongan magang backend programmer Golang Node.js,3,IDJOB202603149,Backend Engineer,Tangerang,Hybrid,10500000,9.759,10.1356
+Q11,Lowongan magang backend programmer Golang Node.js,4,IDJOB202602727,Senior Backend Engineer,Semarang,Hybrid,19500000,9.759,10.1356
+Q11,Lowongan magang backend programmer Golang Node.js,5,IDJOB202603391,Software Engineer Backend,Jakarta,On-site,14000000,9.759,10.1356
+Q11,Lowongan magang backend programmer Golang Node.js,6,IDJOB202600744,Software Engineer Backend,Remote - Indonesia,Remote,22000000,9.759,10.1356
+Q11,Lowongan magang backend programmer Golang Node.js,7,IDJOB202602830,Backend Engineer,Bandung,On-site,15000000,9.759,10.1356
+Q11,Lowongan magang backend programmer Golang Node.js,8,IDJOB202602125,Software Engineer Backend,Jakarta,Hybrid,22000000,9.5703,10.1356
+Q11,Lowongan magang backend programmer Golang Node.js,9,IDJOB202600648,Software Engineer Backend,Remote - Indonesia,Remote,15000000,9.5703,10.1356
+Q11,Lowongan magang backend programmer Golang Node.js,10,IDJOB202600376,Backend Engineer,Bandung,On-site,12000000,9.5703,10.1356
+Q12,Kerja remote developer web TypeScript dari rumah,1,IDJOB202602482,Senior Web Developer,Medan,Remote,16000000,11.7693,10.4652
+Q12,Kerja remote developer web TypeScript dari rumah,2,IDJOB202600025,Web Developer,Tangerang,Remote,16500000,11.2646,10.4652
+Q12,Kerja remote developer web TypeScript dari rumah,3,IDJOB202601501,Senior Web Developer,Surabaya,Remote,21000000,11.2646,10.4652
+Q12,Kerja remote developer web TypeScript dari rumah,4,IDJOB202601764,Web Developer,Surabaya,Remote,15000000,11.0281,10.4652
+Q12,Kerja remote developer web TypeScript dari rumah,5,IDJOB202600615,Web Developer,Bandung,Remote,7000000,11.0281,10.4652
+Q12,Kerja remote developer web TypeScript dari rumah,6,IDJOB202602924,Senior Web Developer,Surabaya,Remote,19500000,11.0281,10.4652
+Q12,Kerja remote developer web TypeScript dari rumah,7,IDJOB202601236,Senior Web Developer,Jakarta,Remote,28500000,10.8014,10.4652
+Q12,Kerja remote developer web TypeScript dari rumah,8,IDJOB202601703,Lead Web Developer,Yogyakarta,Hybrid,22500000,10.6333,10.4652
+Q12,Kerja remote developer web TypeScript dari rumah,9,IDJOB202602159,Web Developer,Jakarta,Remote,22000000,10.5838,10.4652
+Q12,Kerja remote developer web TypeScript dari rumah,10,IDJOB202601104,Senior Web Developer,Jakarta,Hybrid,30000000,10.4003,10.4652
+Q13,Lowongan fresh graduate data analyst tanpa syarat gelar,1,IDJOB202601708,Business Data Analyst,Bali,Hybrid,10000000,2.3568,11.9912
+Q13,Lowongan fresh graduate data analyst tanpa syarat gelar,2,IDJOB202600363,Senior Data Analyst,Bandung,On-site,13500000,2.3275,11.9912
+Q13,Lowongan fresh graduate data analyst tanpa syarat gelar,3,IDJOB202603175,Data Analyst,Jakarta,Remote,11000000,2.3275,11.9912
+Q13,Lowongan fresh graduate data analyst tanpa syarat gelar,4,IDJOB202602578,Data Analyst,Jakarta,On-site,14000000,2.3275,11.9912
+Q13,Lowongan fresh graduate data analyst tanpa syarat gelar,5,IDJOB202600979,Lead Marketing Data Analyst,Bali,Hybrid,16500000,2.3275,11.9912
+Q13,Lowongan fresh graduate data analyst tanpa syarat gelar,6,IDJOB202600493,Senior Marketing Data Analyst,Tangerang,On-site,19000000,2.3275,11.9912
+Q13,Lowongan fresh graduate data analyst tanpa syarat gelar,7,IDJOB202601544,Data Analyst,Tangerang,Remote,8500000,2.2996,11.9912
+Q13,Lowongan fresh graduate data analyst tanpa syarat gelar,8,IDJOB202603350,Data Analyst,Bali,Remote,9000000,2.2996,11.9912
+Q13,Lowongan fresh graduate data analyst tanpa syarat gelar,9,IDJOB202602085,Marketing Data Analyst,Tangerang,Hybrid,10500000,2.299,11.9912
+Q13,Lowongan fresh graduate data analyst tanpa syarat gelar,10,IDJOB202602235,Marketing Data Analyst,Bekasi,Hybrid,9000000,2.299,11.9912
+Q14,Magang software engineer Python GitHub,1,IDJOB202601390,Software Engineer Backend,Tangerang,Remote,12500000,3.989,7.9334
+Q14,Magang software engineer Python GitHub,2,IDJOB202601285,Software Engineer Frontend,Jakarta,Remote,20500000,3.989,7.9334
+Q14,Magang software engineer Python GitHub,3,IDJOB202600949,Software Engineer Backend,Tangerang,Hybrid,17000000,3.989,7.9334
+Q14,Magang software engineer Python GitHub,4,IDJOB202600813,Software Engineer Backend,Bali,On-site,11500000,3.989,7.9334
+Q14,Magang software engineer Python GitHub,5,IDJOB202601926,Software Engineer Backend,Yogyakarta,Hybrid,8500000,3.989,7.9334
+Q14,Magang software engineer Python GitHub,6,IDJOB202601135,Software Engineer Backend,Surabaya,Hybrid,17500000,3.9076,7.9334
+Q14,Magang software engineer Python GitHub,7,IDJOB202601487,Software Engineer Frontend,Remote - Indonesia,Remote,15500000,3.9076,7.9334
+Q14,Magang software engineer Python GitHub,8,IDJOB202603483,Software Engineer Frontend,Makassar,Hybrid,10500000,3.9076,7.9334
+Q14,Magang software engineer Python GitHub,9,IDJOB202601904,Software Engineer Frontend,Makassar,Hybrid,11000000,3.9076,7.9334
+Q14,Magang software engineer Python GitHub,10,IDJOB202603006,Senior Software Engineer Frontend,Bandung,Hybrid,18000000,3.9076,7.9334
+Q15,Kontrak kerja frontend developer JavaScript CSS,1,IDJOB202602230,Web Developer,Tangerang,On-site,14500000,11.7563,8.8201
+Q15,Kontrak kerja frontend developer JavaScript CSS,2,IDJOB202600329,Web Developer,Medan,On-site,12000000,11.6624,8.8201
+Q15,Kontrak kerja frontend developer JavaScript CSS,3,IDJOB202601678,Web Developer,Bali,Hybrid,10500000,11.5358,8.8201
+Q15,Kontrak kerja frontend developer JavaScript CSS,4,IDJOB202603166,Senior Web Developer,Bali,Remote,16500000,11.4011,8.8201
+Q15,Kontrak kerja frontend developer JavaScript CSS,5,IDJOB202602666,Senior Web Developer,Bali,On-site,20000000,11.3235,8.8201
+Q15,Kontrak kerja frontend developer JavaScript CSS,6,IDJOB202600838,Web Developer,Yogyakarta,Hybrid,8500000,11.3235,8.8201
+Q15,Kontrak kerja frontend developer JavaScript CSS,7,IDJOB202601088,Web Developer,Jakarta,On-site,16500000,11.3235,8.8201
+Q15,Kontrak kerja frontend developer JavaScript CSS,8,IDJOB202603037,Senior Web Developer,Bandung,Hybrid,18000000,11.3235,8.8201
+Q15,Kontrak kerja frontend developer JavaScript CSS,9,IDJOB202602487,Web Developer,Jakarta,Hybrid,13500000,11.1513,8.8201
+Q15,Kontrak kerja frontend developer JavaScript CSS,10,IDJOB202600649,Lead Web Developer,Jakarta,On-site,29500000,11.1191,8.8201
+Q16,Data Scientist Python scikit-learn Surabaya,1,IDJOB202600736,Data Scientist,Surabaya,Remote,18000000,14.011,10.7738
+Q16,Data Scientist Python scikit-learn Surabaya,2,IDJOB202601224,Senior Product Data Scientist,Surabaya,On-site,25000000,13.6078,10.7738
+Q16,Data Scientist Python scikit-learn Surabaya,3,IDJOB202601701,Data Scientist,Surabaya,On-site,17500000,13.2073,10.7738
+Q16,Data Scientist Python scikit-learn Surabaya,4,IDJOB202601421,Data Scientist,Surabaya,Hybrid,18000000,13.1058,10.7738
+Q16,Data Scientist Python scikit-learn Surabaya,5,IDJOB202602465,Applied Scientist,Surabaya,Hybrid,16000000,12.9599,10.7738
+Q16,Data Scientist Python scikit-learn Surabaya,6,IDJOB202601056,Data Scientist,Surabaya,Hybrid,10000000,12.9599,10.7738
+Q16,Data Scientist Python scikit-learn Surabaya,7,IDJOB202603253,Product Data Scientist,Surabaya,On-site,13000000,12.8688,10.7738
+Q16,Data Scientist Python scikit-learn Surabaya,8,IDJOB202601805,Decision Scientist,Surabaya,On-site,10000000,12.7218,10.7738
+Q16,Data Scientist Python scikit-learn Surabaya,9,IDJOB202601978,Data Scientist,Surabaya,On-site,12500000,12.4925,10.7738
+Q16,Data Scientist Python scikit-learn Surabaya,10,IDJOB202601058,Applied Scientist,Surabaya,Remote,18000000,12.4925,10.7738
+Q17,Product Analyst BigQuery Experimentation Fintech,1,IDJOB202600039,Digital Product Analyst,Jakarta,Hybrid,8500000,10.7176,9.2814
+Q17,Product Analyst BigQuery Experimentation Fintech,2,IDJOB202601539,Digital Product Analyst,Bandung,On-site,8000000,10.5167,9.2814
+Q17,Product Analyst BigQuery Experimentation Fintech,3,IDJOB202601782,Growth Analyst,Jakarta,Hybrid,19000000,10.115,9.2814
+Q17,Product Analyst BigQuery Experimentation Fintech,4,IDJOB202602353,Lead Growth Analyst,Semarang,On-site,20000000,10.115,9.2814
+Q17,Product Analyst BigQuery Experimentation Fintech,5,IDJOB202601746,Digital Product Analyst,Jakarta,Hybrid,11000000,9.9578,9.2814
+Q17,Product Analyst BigQuery Experimentation Fintech,6,IDJOB202602036,Senior Product Analyst,Bandung,On-site,20500000,9.9578,9.2814
+Q17,Product Analyst BigQuery Experimentation Fintech,7,IDJOB202600816,Customer Insights Analyst,Jakarta,Remote,17500000,9.9058,9.2814
+Q17,Product Analyst BigQuery Experimentation Fintech,8,IDJOB202601928,Senior Customer Insights Analyst,Bandung,On-site,21000000,9.9058,9.2814
+Q17,Product Analyst BigQuery Experimentation Fintech,9,IDJOB202602859,Product Analyst,Jakarta,Remote,14500000,9.7848,9.2814
+Q17,Product Analyst BigQuery Experimentation Fintech,10,IDJOB202602027,Digital Product Analyst,Jakarta,Hybrid,19500000,9.7848,9.2814
+Q18,Remote Indonesia Cloud Engineer AWS Docker,1,IDJOB202600672,Cloud Engineer,Remote - Indonesia,Remote,17500000,13.2979,10.5288
+Q18,Remote Indonesia Cloud Engineer AWS Docker,2,IDJOB202600061,Site Reliability Engineer,Remote - Indonesia,Remote,21000000,12.9721,10.5288
+Q18,Remote Indonesia Cloud Engineer AWS Docker,3,IDJOB202603583,Cloud Engineer,Remote - Indonesia,Remote,26000000,11.0703,10.5288
+Q18,Remote Indonesia Cloud Engineer AWS Docker,4,IDJOB202601548,DevOps Engineer,Remote - Indonesia,Remote,20000000,10.9939,10.5288
+Q18,Remote Indonesia Cloud Engineer AWS Docker,5,IDJOB202601362,Site Reliability Engineer,Remote - Indonesia,Remote,26500000,10.8521,10.5288
+Q18,Remote Indonesia Cloud Engineer AWS Docker,6,IDJOB202602424,Senior Cloud Engineer,Bandung,Remote,31500000,10.4917,10.5288
+Q18,Remote Indonesia Cloud Engineer AWS Docker,7,IDJOB202601704,Lead Cloud Engineer,Bandung,Remote,33000000,10.4917,10.5288
+Q18,Remote Indonesia Cloud Engineer AWS Docker,8,IDJOB202602725,Lead DevOps Engineer,Remote - Indonesia,Remote,40500000,10.3918,10.5288
+Q18,Remote Indonesia Cloud Engineer AWS Docker,9,IDJOB202602592,Infrastructure Engineer,Remote - Indonesia,Remote,26500000,10.3835,10.5288
+Q18,Remote Indonesia Cloud Engineer AWS Docker,10,IDJOB202600377,Senior Infrastructure Engineer,Tangerang,Remote,30500000,10.0959,10.5288
+Q19,Junior QA Tester Yogyakarta On-site,1,IDJOB202603211,Senior Software Tester,Yogyakarta,Remote,13500000,9.4381,9.2792
+Q19,Junior QA Tester Yogyakarta On-site,2,IDJOB202602528,Software Tester,Yogyakarta,Remote,8500000,9.0973,9.2792
+Q19,Junior QA Tester Yogyakarta On-site,3,IDJOB202603430,Senior Software Tester,Yogyakarta,Hybrid,10500000,8.9361,9.2792
+Q19,Junior QA Tester Yogyakarta On-site,4,IDJOB202601166,QA Engineer,Yogyakarta,On-site,5000000,8.4195,9.2792
+Q19,Junior QA Tester Yogyakarta On-site,5,IDJOB202600561,Software Tester,Jakarta,On-site,10500000,8.0632,9.2792
+Q19,Junior QA Tester Yogyakarta On-site,6,IDJOB202601977,Software Tester,Jakarta,On-site,11000000,7.8903,9.2792
+Q19,Junior QA Tester Yogyakarta On-site,7,IDJOB202602740,Quality Engineer,Yogyakarta,On-site,5500000,7.7668,9.2792
+Q19,Junior QA Tester Yogyakarta On-site,8,IDJOB202600687,Quality Engineer,Yogyakarta,On-site,6000000,7.7668,9.2792
+Q19,Junior QA Tester Yogyakarta On-site,9,IDJOB202601612,Software Tester,Bandung,On-site,8000000,7.7247,9.2792
+Q19,Junior QA Tester Yogyakarta On-site,10,IDJOB202602246,QA Engineer,Yogyakarta,Hybrid,5000000,7.6316,9.2792
+Q20,API Engineer Redis PostgreSQL E-commerce,1,IDJOB202602049,Senior API Engineer,Jakarta,Hybrid,27500000,13.1644,8.8043
+Q20,API Engineer Redis PostgreSQL E-commerce,2,IDJOB202602023,API Engineer,Surabaya,Hybrid,16500000,12.8989,8.8043
+Q20,API Engineer Redis PostgreSQL E-commerce,3,IDJOB202603189,API Engineer,Jakarta,Hybrid,19000000,12.8989,8.8043
+Q20,API Engineer Redis PostgreSQL E-commerce,4,IDJOB202600124,API Engineer,Jakarta,On-site,21000000,11.8743,8.8043
+Q20,API Engineer Redis PostgreSQL E-commerce,5,IDJOB202602320,API Engineer,Yogyakarta,Remote,11000000,11.6147,8.8043
+Q20,API Engineer Redis PostgreSQL E-commerce,6,IDJOB202601439,API Engineer,Jakarta,Hybrid,17000000,11.3662,8.8043
+Q20,API Engineer Redis PostgreSQL E-commerce,7,IDJOB202603562,API Engineer,Jakarta,Hybrid,23500000,10.9001,8.8043
+Q20,API Engineer Redis PostgreSQL E-commerce,8,IDJOB202601876,API Engineer,Bandung,Hybrid,10000000,10.9001,8.8043
+Q20,API Engineer Redis PostgreSQL E-commerce,9,IDJOB202602562,API Engineer,Jakarta,Hybrid,18500000,10.9001,8.8043
+Q20,API Engineer Redis PostgreSQL E-commerce,10,IDJOB202602045,API Engineer,Bekasi,Hybrid,14500000,10.9001,8.8043

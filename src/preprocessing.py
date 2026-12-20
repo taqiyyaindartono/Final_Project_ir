@@ -40,7 +40,7 @@ def preprocess_text(text: str) -> list[str]:
     text = text.lower() #lowercasing
     text = re.sub(r"[^a-z0-9\s\+\#]", " ", text) #remove special characters except + and #
     tokens = word_tokenize(text) #tokenization
-    tokens = [t for t in tokens if t not in STOP_WORDS and len(t) > 1]
+    tokens = [t for t in tokens if t not in STOP_WORDS and len(t) > 1] #filtering token if in stopword and =1 char
     return tokens
 
 def preprocess_to_string(text: str) -> str:
